@@ -1,0 +1,13 @@
+version: '3.8'  # Укажите версию, если не было
+
+services:
+  postgres:
+    container_name: postgres-poker-monitoring
+    image: 'postgres:16'
+    environment:
+      - 'POSTGRES_DB=pokerdb'
+      - 'POSTGRES_PASSWORD=admin'
+      - 'POSTGRES_USER=admin'
+    ports:
+      - '5432'
+
